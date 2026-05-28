@@ -1,0 +1,31 @@
+{
+  "name": "SonicVault — Web Music Player",
+  "short_name": "SonicVault",
+  "description": "A premium local music player. Play and manage your music library from your browser.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "shortcuts": [
+    {
+      "name": "Library",
+      "url": "/library",
+      "description": "Open your music library"
+    },
+    {
+      "name": "Playlists",
+      "url": "/playlists",
+      "description": "Open your playlists"
+    }
+  ]
+}
